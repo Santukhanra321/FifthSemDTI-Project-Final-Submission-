@@ -1,0 +1,9 @@
+/home/anonymous/Practical/MiniPeoject/rCore-Tutorial-v3/os/target/riscv64gc-unknown-none-elf/release/build/buddy_system_allocator/1246aba90bfe2415/out/buddy_system_allocator-1246aba90bfe2415.d: /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/lib.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/frame.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/linked_list.rs
+
+/home/anonymous/Practical/MiniPeoject/rCore-Tutorial-v3/os/target/riscv64gc-unknown-none-elf/release/build/buddy_system_allocator/1246aba90bfe2415/out/libbuddy_system_allocator-1246aba90bfe2415.rlib: /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/lib.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/frame.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/linked_list.rs
+
+/home/anonymous/Practical/MiniPeoject/rCore-Tutorial-v3/os/target/riscv64gc-unknown-none-elf/release/build/buddy_system_allocator/1246aba90bfe2415/out/libbuddy_system_allocator-1246aba90bfe2415.rmeta: /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/lib.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/frame.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/linked_list.rs
+
+/home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/lib.rs:
+/home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/frame.rs:
+/home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/buddy_system_allocator-0.6.0/src/linked_list.rs:

@@ -1,0 +1,10 @@
+/home/anonymous/Practical/MiniPeoject/rCore-Tutorial-v3/os/target/riscv64gc-unknown-none-elf/release/build/log/732ac384eea8e3b2/out/log-732ac384eea8e3b2.d: /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs
+
+/home/anonymous/Practical/MiniPeoject/rCore-Tutorial-v3/os/target/riscv64gc-unknown-none-elf/release/build/log/732ac384eea8e3b2/out/liblog-732ac384eea8e3b2.rlib: /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs
+
+/home/anonymous/Practical/MiniPeoject/rCore-Tutorial-v3/os/target/riscv64gc-unknown-none-elf/release/build/log/732ac384eea8e3b2/out/liblog-732ac384eea8e3b2.rmeta: /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs /home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs
+
+/home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/lib.rs:
+/home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/macros.rs:
+/home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/serde.rs:
+/home/anonymous/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.35/src/__private_api.rs:
